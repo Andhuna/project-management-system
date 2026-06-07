@@ -1,0 +1,188 @@
+/* ===========================
+   Project Edit Page
+=========================== */
+
+.project-edit-page {
+    padding: 20px;
+}
+
+/* Top Header */
+
+.edit-header {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.edit-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+
+.edit-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.edit-buttons button {
+    min-width: 110px;
+    height: 46px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.save-btn {
+    background: #109bce;
+    color: #fff;
+}
+
+.apply-btn {
+    background: #109bce;
+    color: #fff;
+}
+
+.back-btn {
+    background: #002b5c;
+    color: #fff;
+}
+
+/* ===========================
+   Card
+=========================== */
+
+.edit-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.edit-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 30px;
+    border-bottom: 1px solid #eee;
+}
+
+.edit-card-header h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #444;
+}
+
+.edit-info {
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.edit-card-body {
+    padding: 30px;
+}
+
+.edit-form-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px 38px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #444;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #d8d8d8;
+    border-radius: 4px;
+    padding: 0 14px;
+    font-size: 15px;
+    background: #fff;
+}
+
+.required {
+    color: red;
+}
+
+/* ===========================
+   Radio
+=========================== */
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 48px;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+    font-size: 16px;
+}
+
+.radio-group input {
+    width: auto;
+    height: auto;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:1400px){
+
+    .edit-form-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+@media (max-width:992px){
+
+    .edit-form-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .edit-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .edit-form-grid{
+        grid-template-columns:1fr;
+    }
+
+}
